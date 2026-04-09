@@ -1,0 +1,35 @@
+{
+  "name": "movie-audio-sync",
+  "version": "0.1.0",
+  "description": "Sync external movie audio tracks and remux them with ffmpeg.",
+  "author": {
+    "name": "Gilberto-xyz"
+  },
+  "license": "MIT",
+  "keywords": [
+    "audio-sync",
+    "ffmpeg",
+    "movies",
+    "media",
+    "remux"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Movie Audio Sync",
+    "shortDescription": "Sync external audio tracks with movies using ffmpeg.",
+    "longDescription": "Align a source reference track to a target reference track, apply that transform to the dub, and remux the synced result into the target movie.",
+    "developerName": "Gilberto-xyz",
+    "category": "Media",
+    "capabilities": [
+      "Media",
+      "Automation",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Sync this external dub track with my movie file.",
+      "Build an ffmpeg sync command for this movie and audio.",
+      "Check whether this audio has constant offset or drift."
+    ],
+    "brandColor": "#0F766E"
+  }
+}
